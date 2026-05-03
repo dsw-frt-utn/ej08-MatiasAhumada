@@ -17,6 +17,20 @@
             var product = new Product("Mouse");
             string result = helper.CompararCopias(10, product);
             Console.WriteLine(result);
+            
+            //PROBLEMA 4
+            var note = new Note();
+            double promedio1 = note.CalcularPromedio(8, 9, 10);
+            Console.WriteLine($"Promedio: {promedio1}");
+
+            double promedio2 = note.CalcularPromedio(8, null, 10);
+            Console.WriteLine($"Promedio con null: {promedio2}");
+
+            double promedio3 = note.CalcularPromedio(null, null, null);
+            Console.WriteLine($"Promedio todo null: {promedio3}");
+
+            double promedio4 = note.CalcularPromedio(5, 15, -5);
+            Console.WriteLine($"Promedio con inválidos: {promedio4}");
         }
 
     }
