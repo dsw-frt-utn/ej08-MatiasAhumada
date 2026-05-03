@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            //PROBLEMA 1 
+            var helper = new ProductHelper();
+            string etiqueta = helper.ObtenerEtiquetaProducto(123, "Laptop", 1500.50m);
+            Console.WriteLine(etiqueta);
+
         }
     }
 }
