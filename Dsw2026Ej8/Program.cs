@@ -9,6 +9,9 @@
             string etiqueta = helper.ObtenerEtiquetaProducto(123, "Laptop", 1500.50m);
             Console.WriteLine(etiqueta);
 
+            //PROBLEMA 2
+            string resumenVenta = helper.CrearResumenVenta(456, "Mouse", 5, 25.99m);
+            Console.WriteLine(resumenVenta);
         }
     }
 }
