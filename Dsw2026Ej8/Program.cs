@@ -12,6 +12,12 @@
             //PROBLEMA 2
             string resumenVenta = helper.CrearResumenVenta(456, "Mouse", 5, 25.99m);
             Console.WriteLine(resumenVenta);
+
+            //PROBLEMA 3
+            var product = new Product("Mouse");
+            string result = helper.CompararCopias(10, product);
+            Console.WriteLine(result);
         }
+
     }
 }

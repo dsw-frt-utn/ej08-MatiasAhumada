@@ -1,5 +1,26 @@
 namespace Dsw2026Ej8;
 
+public class Product
+{
+    public string _description { get; private set; }
+
+    public Product(string description)
+    {
+        _description = description;
+    }
+
+    public void SetDescription(string newDescription)
+    {
+        _description = newDescription;
+    }
+
+    public string NormalizarCodigoProducto(string code)
+    {
+        return code.ToProductCode();
+    }
+
+
+}
 public partial class ProductHelper
 {
     //PROBLEMA 1
@@ -14,5 +35,14 @@ public partial class ProductHelper
         var _total = _quantityValidate * unitPrice;
         var anonima = new { Code = productCode, Description = productDescription, Quantity = quiantity, Total = _total };
         return $"{anonima.Code} - {anonima.Description} = {FormatearPrecio(anonima.Total)}";
+    }
+    //PROBLEMA 3
+    public string CompararCopias(int originalValue, Product product)
+    {
+        var _localCopy = originalValue;
+        _localCopy++;
+        Product _productCopy = product;
+        _productCopy.SetDescription("Cambio");
+        return $"{originalValue}-{_localCopy}-{_productCopy._description}";
     }
 }
