@@ -17,7 +17,7 @@
             var product = new Product("Mouse");
             string result = helper.CompararCopias(10, product);
             Console.WriteLine(result);
-            
+
             //PROBLEMA 4
             var note = new Note();
             double promedio1 = note.CalcularPromedio(8, 9, 10);
@@ -31,6 +31,14 @@
 
             double promedio4 = note.CalcularPromedio(5, 15, -5);
             Console.WriteLine($"Promedio con inválidos: {promedio4}");
+            //PROBLEMA 5
+            var sale = new Sale(100m);
+            Sale ventaMinorista = new RetailSale(1000m);
+            Sale ventaMayorista = new WholesaleSale(1000m);
+
+            Console.WriteLine($"Retail: {sale.ObtenerImporteFinal(ventaMinorista)}");
+            Console.WriteLine($"Wholesale: {sale.ObtenerImporteFinal(ventaMayorista)}");
+
         }
 
     }
