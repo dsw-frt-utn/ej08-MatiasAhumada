@@ -39,6 +39,16 @@
             Console.WriteLine($"Retail: {sale.ObtenerImporteFinal(ventaMinorista)}");
             Console.WriteLine($"Wholesale: {sale.ObtenerImporteFinal(ventaMayorista)}");
 
+            //PROBLEMA 6
+            string codigo1 = product.NormalizarCodigoProducto(" ab 123 x ");
+            Console.WriteLine($"Código normalizado: {codigo1}");
+
+            string codigo2 = product.NormalizarCodigoProducto(null);
+            Console.WriteLine($"Código null: {codigo2}");
+
+            string codigo3 = product.NormalizarCodigoProducto("  producto  test  ");
+            Console.WriteLine($"Código con espacios: {codigo3}");
+
         }
 
     }
